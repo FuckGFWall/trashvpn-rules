@@ -1,0 +1,45 @@
+# Merge into an existing config; VPN is the client's actual tunnel/group.
+mode: rule
+rule-providers:
+  trashvpn-vpn-domain:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/FuckGFWall/trashvpn-rules/rules/common/vpn-domain.mrs"
+    path: ./trashvpn-rules/common/vpn-domain.mrs
+    interval: 86400
+  trashvpn-lan-domain:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/FuckGFWall/trashvpn-rules/rules/common/lan-domain.mrs"
+    path: ./trashvpn-rules/common/lan-domain.mrs
+    interval: 86400
+  trashvpn-lan-ip:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: "https://raw.githubusercontent.com/FuckGFWall/trashvpn-rules/rules/common/lan-ip.mrs"
+    path: ./trashvpn-rules/common/lan-ip.mrs
+    interval: 86400
+  trashvpn-ru-domain:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/FuckGFWall/trashvpn-rules/rules/ru/local-domain.mrs"
+    path: ./trashvpn-rules/ru/local-domain.mrs
+    interval: 86400
+  trashvpn-ru-ip:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: "https://raw.githubusercontent.com/FuckGFWall/trashvpn-rules/rules/ru/local-ip.mrs"
+    path: ./trashvpn-rules/ru/local-ip.mrs
+    interval: 86400
+rules:
+  - RULE-SET,trashvpn-vpn-domain,VPN
+  - RULE-SET,trashvpn-lan-domain,DIRECT
+  - RULE-SET,trashvpn-lan-ip,DIRECT,no-resolve
+  - RULE-SET,trashvpn-ru-domain,DIRECT
+  - RULE-SET,trashvpn-ru-ip,DIRECT,no-resolve
+  - MATCH,VPN
