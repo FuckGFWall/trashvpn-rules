@@ -1,0 +1,4 @@
+# Local names, not public country/service domains.
++.home.arpa
++.local
++.localhost

@@ -1,0 +1,71 @@
+name: Build and publish rules
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trashvpn-rules-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      MIHOMO_VERSION: 'v1.19.34'
+      MIHOMO_SHA256: '2763f5b414527f7baf6dc57e3f82f3ab561eedf34bfd7c2f2cde1f7e592efe06'
+    steps:
+      - name: Check out generator
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Install checksum-pinned Mihomo
+        run: |
+          archive="mihomo-linux-amd64-compatible-${MIHOMO_VERSION}.gz"
+          curl --fail --silent --show-error --location --retry 3 --max-time 90 \
+            "https://github.com/MetaCubeX/mihomo/releases/download/${MIHOMO_VERSION}/${archive}" \
+            -o "$RUNNER_TEMP/$archive"
+          printf '%s  %s\n' "$MIHOMO_SHA256" "$RUNNER_TEMP/$archive" | sha256sum --check --strict
+          gzip -dc "$RUNNER_TEMP/$archive" > "$RUNNER_TEMP/mihomo"
+          chmod +x "$RUNNER_TEMP/mihomo"
+          "$RUNNER_TEMP/mihomo" -v
+
+      - name: Read last published snapshot
+        id: baseline
+        run: |
+          if git ls-remote --exit-code origin refs/heads/rules; then
+            git fetch --no-tags --depth=1 origin refs/heads/rules
+            previous=$(git rev-parse FETCH_HEAD)
+            git show "$previous:manifest.json" > "$RUNNER_TEMP/rules-previous.json"
+            echo "commit=$previous" >> "$GITHUB_OUTPUT"
+          else
+            status=$?
+            if [[ "$status" != 2 ]]; then exit "$status"; fi
+            echo 'commit=' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Test, generate and verify
+        env:
+          PREVIOUS: ${{ steps.baseline.outputs.commit }}
+        run: |
+          python3 -m unittest discover -s tests -v
+          opts=()
+          if [[ -n "$PREVIOUS" ]]; then
+            opts+=(--previous "$RUNNER_TEMP/rules-previous.json")
+          fi
+          python3 scripts/build_rules.py --mihomo "$RUNNER_TEMP/mihomo" \
+            --output "$RUNNER_TEMP/rules-dist" "${opts[@]}"
+          python3 tests/smoke_mihomo.py --mihomo "$RUNNER_TEMP/mihomo" \
+            --output "$RUNNER_TEMP/rules-dist"
+
+      - name: Publish to the rules branch
+        env:
+          PREVIOUS: ${{ steps.baseline.outputs.commit }}
+        run: bash scripts/publish.sh "$RUNNER_TEMP/rules-dist" "$PREVIOUS"

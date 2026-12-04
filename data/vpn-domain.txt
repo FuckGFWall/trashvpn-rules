@@ -1,0 +1,27 @@
+# Known international services that take precedence over country domains.
++.cdninstagram.com
++.discord.com
++.discord.gg
++.discordapp.com
++.discordapp.net
++.facebook.com
++.facebook.net
++.fbcdn.net
++.google.com
++.google.ru
++.googleapis.com
++.googlevideo.com
++.gstatic.com
++.instagram.com
++.t.me
++.telegram.me
++.telegram.org
++.twitter.com
++.twimg.com
++.whatsapp.com
++.whatsapp.net
++.x.com
++.youtu.be
++.youtube.com
++.youtube.ru
++.ytimg.com
