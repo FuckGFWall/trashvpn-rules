@@ -56,12 +56,17 @@ jobs:
           PREVIOUS: ${{ steps.baseline.outputs.commit }}
         run: |
           python3 -m unittest discover -s tests -v
+          # Avoid the shared unauthenticated GitHub REST quota on hosted runners.
+          upstream=$(git -c http.https://github.com/.extraheader= ls-remote --exit-code \
+            https://github.com/MetaCubeX/meta-rules-dat.git refs/heads/meta)
+          read -r upstream_sha upstream_ref <<< "$upstream"
+          [[ "$upstream_ref" == refs/heads/meta ]]
           opts=()
           if [[ -n "$PREVIOUS" ]]; then
             opts+=(--previous "$RUNNER_TEMP/rules-previous.json")
           fi
           python3 scripts/build_rules.py --mihomo "$RUNNER_TEMP/mihomo" \
-            --output "$RUNNER_TEMP/rules-dist" "${opts[@]}"
+            --output "$RUNNER_TEMP/rules-dist" --upstream-commit "$upstream_sha" "${opts[@]}"
           python3 tests/smoke_mihomo.py --mihomo "$RUNNER_TEMP/mihomo" \
             --output "$RUNNER_TEMP/rules-dist"
 
