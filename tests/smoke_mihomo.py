@@ -26,6 +26,16 @@ class StubSocks(socketserver.StreamRequestHandler):
         self.wfile.write(b'\x05\x00\x00\x01' + b'\0' * 6)
         assert self.rfile.read(4) == b'ping'
         self.wfile.write(self.server.label + b'\n')
+        self.wfile.flush()
+        # Keep the tunnel open until the probe has consumed the response.
+        # Closing immediately can race Mihomo's bidirectional relay and lose
+        # the response before it reaches the client.
+        self.connection.settimeout(10)
+        try:
+            while self.rfile.read(1):
+                pass
+        except (TimeoutError, ConnectionResetError):
+            pass
 
 
 @contextmanager
@@ -65,8 +75,13 @@ def route_for(port, target):
         for line in reader:
             if line == b'\r\n':
                 break
+        else:
+            raise RuntimeError(f'CONNECT {authority}: EOF before end of headers')
         sock.sendall(b'ping')
-        return reader.readline().strip().decode('ascii')
+        response = reader.readline()
+        if not response:
+            raise RuntimeError(f'CONNECT {authority}: EOF before outbound label')
+        return response.strip().decode('ascii')
 
 
 def checked_file(dist, relative_path, digest, size=None):
