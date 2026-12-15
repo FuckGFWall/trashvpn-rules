@@ -43,15 +43,15 @@
   "providers": {
     "cn/local-domain.mrs": {
       "behavior": "domain",
-      "bytes": 35975,
-      "entries": 5639,
+      "bytes": 35607,
+      "entries": 5637,
       "format": "mrs",
-      "sha256": "0fab8b7e4e81d2429ccbce6fcc9181e4986d002c9155d7df8768583c43c0dc96",
+      "sha256": "a903d6f3bd9ecf13bd4867f8c923e373e4c57f5b3018b5f9f489cae6b145d153",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geosite/geolocation-cn.list",
-          "sha256": "019a1ce81c9a3490d8024db1f3746b1ffbf3592574957c5c5b98bd19ed8aaafa"
+          "sha256": "fb04ae38129f9567cb0b251e98a687c0bb6437102288ab67f50b179db40768b6"
         },
         {
           "origin": "upstream",
@@ -131,7 +131,7 @@
         {
           "origin": "upstream",
           "path": "geo/geosite/category-ir.list",
-          "sha256": "ddc208198527282d2fa7534cd779b6afd8d824d991a92b59d641cedb31b80d73"
+          "sha256": "feb3591ab332819a6df5a66e636afed9fdc84e794f3b6e5437176303e94d2c22"
         }
       ]
     },
@@ -151,15 +151,15 @@
     },
     "ru/local-domain.mrs": {
       "behavior": "domain",
-      "bytes": 9513,
-      "entries": 1180,
+      "bytes": 9586,
+      "entries": 1188,
       "format": "mrs",
-      "sha256": "3dc73fa3600b0e79269f2d2c238f9de788020ddea9b56065f0e668e3a7262f7b",
+      "sha256": "a8c46d985a795340b5240812faf61ff8a4f895eea35645636e081118fe0a4980",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geosite/category-ru.list",
-          "sha256": "ebd7fc9cc9442a010933279af996e546d254afe5560047e64167856832b9c8e9"
+          "sha256": "cac892b47b264e9a681ebbac520265bdd76741935519acdb850deb14fc3bcb0b"
         }
       ]
     },
@@ -178,10 +178,10 @@
       ]
     }
   },
-  "revision": "f82a2cda0e08a3b865ce8fb9fadc474732a03c91356ff5f7845901400b487467",
+  "revision": "1f3c9b31353279ae279733bc71b2daeb68fd92542a1ae3442d7ebd7deb069ae3",
   "schema_version": 1,
   "upstream": {
-    "commit": "7f884e9a477d37cc3b913c72d71ad0e29da674d7",
+    "commit": "dbcd3b2df1bb1f71757472d013a1a701c40de16d",
     "ref": "meta",
     "repository": "https://github.com/MetaCubeX/meta-rules-dat"
   }
