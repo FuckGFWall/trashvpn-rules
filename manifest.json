@@ -51,7 +51,7 @@
         {
           "origin": "upstream",
           "path": "geo/geosite/geolocation-cn.list",
-          "sha256": "263bf069684fa44039f87bb2cd72209080a5ef4ba60834debf8a14f45714134a"
+          "sha256": "2d399937add91647266883c46aa5cfbd8a4478315bdf0387af74723fd8f18368"
         },
         {
           "origin": "upstream",
@@ -67,15 +67,15 @@
     },
     "cn/local-ip.mrs": {
       "behavior": "ipcidr",
-      "bytes": 24832,
-      "entries": 5431,
+      "bytes": 24712,
+      "entries": 5427,
       "format": "mrs",
-      "sha256": "fd433638fa52f50a68faa91e2899899f51c02cf31bb300a4720e976e2873147d",
+      "sha256": "aa4ca144d92cb78fe57d5dec51a18968e09513cbd56e525cb994808ab272eab7",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geoip/cn.list",
-          "sha256": "75c6a4253f3efa06f5ac953c9aa2b3c614989e2e035a18ed4b15f6072f58563f"
+          "sha256": "a7cb40d7e3082bef6d33f8c3bb2039e3b210c119b456e3ab0bb18879c5d5af52"
         }
       ]
     },
@@ -131,21 +131,21 @@
         {
           "origin": "upstream",
           "path": "geo/geosite/category-ir.list",
-          "sha256": "462f0a8dd66621ce45d8c68a75751e8fc993eb24aaf5b917ac65d8778d599efb"
+          "sha256": "5f4c3a1d3936d44a761a26a0aaaf2004bd25d3d14ee51f80d1507ba6ea8356c6"
         }
       ]
     },
     "ir/local-ip.mrs": {
       "behavior": "ipcidr",
-      "bytes": 15562,
-      "entries": 2708,
+      "bytes": 15603,
+      "entries": 2714,
       "format": "mrs",
-      "sha256": "f593749d4df36734c121b5f4d8dfaedcb9b528756d8a77dac5dcec6e6324944c",
+      "sha256": "62fbfa3f971873c997990ff305a88183dc0e07ad7a47d8f770d695fad13393d2",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geoip/ir.list",
-          "sha256": "d96362628366a1a4c7d462efe4c506ae9e7d858d903c47ed354f404581ab0ac2"
+          "sha256": "ffef448e3d9d014240edc3949fc23184d45001c5d79ec64b12a017a1f801ef8e"
         }
       ]
     },
@@ -159,29 +159,29 @@
         {
           "origin": "upstream",
           "path": "geo/geosite/category-ru.list",
-          "sha256": "ca66034313f901f95b7af9eb0281ddbe92e577c57c1e3c5c4c8591d48a539523"
+          "sha256": "4ed8e84dcfb94baac9835d724da1528ba840666c2bdeb0563429cc5fe311b6b1"
         }
       ]
     },
     "ru/local-ip.mrs": {
       "behavior": "ipcidr",
-      "bytes": 120901,
-      "entries": 25473,
+      "bytes": 121303,
+      "entries": 25492,
       "format": "mrs",
-      "sha256": "1e2a90fa627b7547e08eb2185133b2f511aa32c1eb6c3af15de02932eb6eacb3",
+      "sha256": "650abadf5b4fa14372a4a8f8b52d7b8a4bec4554b9cf8b09b71a640887dee183",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geoip/ru.list",
-          "sha256": "6409aaaa4bd0186e78ef8546dd9e994dcac9ec26af557bfca8154f008d114ad4"
+          "sha256": "88d44f897e3d342be5d54d1b75d5b887d05730e4631a01a9ba535d7ff908d132"
         }
       ]
     }
   },
-  "revision": "563735a8a08a1e29cb1095ca4b645b2b205165d55e133bd39ea0b2affafc8d16",
+  "revision": "1f0ceca98d1f6709e89b800f3e960242ecacea3f31adafd84ccf4f7fbecbe752",
   "schema_version": 1,
   "upstream": {
-    "commit": "ab6b1e7b298350bc45f9cbcb318b98ea392749fe",
+    "commit": "76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08",
     "ref": "meta",
     "repository": "https://github.com/MetaCubeX/meta-rules-dat"
   }
