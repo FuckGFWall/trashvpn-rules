@@ -51,7 +51,7 @@
         {
           "origin": "upstream",
           "path": "geo/geosite/geolocation-cn.list",
-          "sha256": "2d399937add91647266883c46aa5cfbd8a4478315bdf0387af74723fd8f18368"
+          "sha256": "54868bc955e3b294ac59910d90fab6730ee183d0601f7cb7a4a8a701945613cd"
         },
         {
           "origin": "upstream",
@@ -131,7 +131,7 @@
         {
           "origin": "upstream",
           "path": "geo/geosite/category-ir.list",
-          "sha256": "5f4c3a1d3936d44a761a26a0aaaf2004bd25d3d14ee51f80d1507ba6ea8356c6"
+          "sha256": "465771f82d0345e67b6b21c269c73b74e7841d2ea6405f959927f8dcfbc80f19"
         }
       ]
     },
@@ -159,7 +159,7 @@
         {
           "origin": "upstream",
           "path": "geo/geosite/category-ru.list",
-          "sha256": "4ed8e84dcfb94baac9835d724da1528ba840666c2bdeb0563429cc5fe311b6b1"
+          "sha256": "8466ee587e2abbb361c99d1998b582663cc62d859d1276aa1be89f96ba430aee"
         }
       ]
     },
@@ -178,10 +178,10 @@
       ]
     }
   },
-  "revision": "1f0ceca98d1f6709e89b800f3e960242ecacea3f31adafd84ccf4f7fbecbe752",
+  "revision": "41d52a3d6ee2ac3d923f31deac83c8158e55730bb4c84491ac60919b9a6b5760",
   "schema_version": 1,
   "upstream": {
-    "commit": "76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08",
+    "commit": "1774f54180c7c9a84f8002a3de1fafa7c120b2c6",
     "ref": "meta",
     "repository": "https://github.com/MetaCubeX/meta-rules-dat"
   }
