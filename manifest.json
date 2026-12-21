@@ -43,15 +43,15 @@
   "providers": {
     "cn/local-domain.mrs": {
       "behavior": "domain",
-      "bytes": 35776,
-      "entries": 5642,
+      "bytes": 35743,
+      "entries": 5649,
       "format": "mrs",
-      "sha256": "92432647f8b0dacb8576e31b2890eea2f245dac30042c962b2067d150e7eb282",
+      "sha256": "e876da3d6da500f92ffb2029882ca2206cb30dc0bd2329528484c8c35420a102",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geosite/geolocation-cn.list",
-          "sha256": "44be9320a3f16057b3983711457f953408460785ca024ad65ab7b9c184a269d7"
+          "sha256": "66fb81d54f0906176d425f61e03ce93b92ce7602704c941da39df2aab397a3f8"
         },
         {
           "origin": "upstream",
@@ -131,7 +131,7 @@
         {
           "origin": "upstream",
           "path": "geo/geosite/category-ir.list",
-          "sha256": "d4a60eaa631b1431aef07e2a887b8ce417fe3d341b78b504a142f7f2d9f602dc"
+          "sha256": "6331de8e88f7f008ad67707f5fe6b140668f870702e7dd4d6379b44549e04d05"
         }
       ]
     },
@@ -159,7 +159,7 @@
         {
           "origin": "upstream",
           "path": "geo/geosite/category-ru.list",
-          "sha256": "498387727f7f729c56f669c02db691045346bfec5806a4fd10f43fd2b54b5e2e"
+          "sha256": "429e1589a18bfb67577fda731f24867019426e793aba06f596b5f8dd14071c7b"
         }
       ]
     },
@@ -178,10 +178,10 @@
       ]
     }
   },
-  "revision": "c4b67bc1bcd324e3e26e4893665fce6ce9a88f113532840a536ec400ae0b9d03",
+  "revision": "2320cc0a44c2dad3f8c787fdbf1f1724b5a3a3046371eaa632d8f8538c8abf1c",
   "schema_version": 1,
   "upstream": {
-    "commit": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
+    "commit": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f",
     "ref": "meta",
     "repository": "https://github.com/MetaCubeX/meta-rules-dat"
   }
