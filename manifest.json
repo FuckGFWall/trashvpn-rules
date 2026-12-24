@@ -43,20 +43,20 @@
   "providers": {
     "cn/local-domain.mrs": {
       "behavior": "domain",
-      "bytes": 35743,
-      "entries": 5649,
+      "bytes": 56759,
+      "entries": 8628,
       "format": "mrs",
-      "sha256": "e876da3d6da500f92ffb2029882ca2206cb30dc0bd2329528484c8c35420a102",
+      "sha256": "3af613994f3b40961c387c7b9947cf6506adf66faacab31859bb7bcd4d79de85",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geosite/geolocation-cn.list",
-          "sha256": "98ec21e9baf47ae27740789d5d05462b13d4c2d8875aaa2384ed61fc8ae60f71"
+          "sha256": "c6014801e98dd685a64bc2381b9bc733b6ea274f4de35f6bc6dea9300a775861"
         },
         {
           "origin": "upstream",
           "path": "geo/geosite/tld-cn.list",
-          "sha256": "9986f4a28ca31e53d500c318e96ac92871d525a3e12d75a7a4c6f69dab1f9e0e"
+          "sha256": "0ab9bbc0786a17c6edca55297d16df43be1292ed1b46cac9e01e99c6b01c7a49"
         },
         {
           "origin": "repository",
@@ -67,15 +67,15 @@
     },
     "cn/local-ip.mrs": {
       "behavior": "ipcidr",
-      "bytes": 24712,
-      "entries": 5427,
+      "bytes": 24702,
+      "entries": 5404,
       "format": "mrs",
-      "sha256": "aa4ca144d92cb78fe57d5dec51a18968e09513cbd56e525cb994808ab272eab7",
+      "sha256": "4eb1cd9f0d95c3fafd0dedf9f4b8b8307b4c4a965d332ad72217f4ad2778c247",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geoip/cn.list",
-          "sha256": "a7cb40d7e3082bef6d33f8c3bb2039e3b210c119b456e3ab0bb18879c5d5af52"
+          "sha256": "0030f507355b702d4cde8e8cee42462630957e25a10c30ec6cafff6c76eaf754"
         }
       ]
     },
@@ -131,57 +131,57 @@
         {
           "origin": "upstream",
           "path": "geo/geosite/category-ir.list",
-          "sha256": "48cfb5320725ce1b857807b77d0db5df0f85a044fd3766eb011e748238e47e7e"
+          "sha256": "4a9ceef808855e2b0b472efca5239d82684fd2f100fa9f0b697b48ef9ab7b89b"
         }
       ]
     },
     "ir/local-ip.mrs": {
       "behavior": "ipcidr",
-      "bytes": 15603,
-      "entries": 2714,
+      "bytes": 15647,
+      "entries": 2720,
       "format": "mrs",
-      "sha256": "62fbfa3f971873c997990ff305a88183dc0e07ad7a47d8f770d695fad13393d2",
+      "sha256": "f1ea5624030c0658f6a5cb7b4f7f0347eb88bc189cac8ddc8f375ed6d84abf94",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geoip/ir.list",
-          "sha256": "ffef448e3d9d014240edc3949fc23184d45001c5d79ec64b12a017a1f801ef8e"
+          "sha256": "dfcca4b88866ef45e0ba17f3ab86c972ae811e650d79fdc98c8dde860535c19e"
         }
       ]
     },
     "ru/local-domain.mrs": {
       "behavior": "domain",
-      "bytes": 9629,
-      "entries": 1191,
+      "bytes": 9512,
+      "entries": 1178,
       "format": "mrs",
-      "sha256": "241df73bdb0f47a32ba4476810e0637b9de4ed250be24d816d92a001861468b0",
+      "sha256": "2bd58141db95b369edae40180767db0371f1b774d2e45f4637e2033ccf878e68",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geosite/category-ru.list",
-          "sha256": "9ed78ba66ea754d477b74f0fd3f2d2914db8fb27160dadbaa6846c093d53b91a"
+          "sha256": "87cbcf4a2b137af1d37a26005f8550d4de573edc95569f01c089d62f3315bd45"
         }
       ]
     },
     "ru/local-ip.mrs": {
       "behavior": "ipcidr",
-      "bytes": 121303,
-      "entries": 25492,
+      "bytes": 121166,
+      "entries": 25537,
       "format": "mrs",
-      "sha256": "650abadf5b4fa14372a4a8f8b52d7b8a4bec4554b9cf8b09b71a640887dee183",
+      "sha256": "0a159258cffaffbc6e4007c14eb29ec2c2053c1aabf467f9f168984a1f423602",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geoip/ru.list",
-          "sha256": "88d44f897e3d342be5d54d1b75d5b887d05730e4631a01a9ba535d7ff908d132"
+          "sha256": "2bf584b3b2b18964a760d5c2c6eefda16af213a6ed84c0e17974a18887332ed5"
         }
       ]
     }
   },
-  "revision": "368c67247489dfbe71fab41f83ac05afdfc23a1591bb98c4169716a2c0f7e5a1",
+  "revision": "9a74424ead034e176d5f40538c94d7ab816ebba37511577bfa61cfba04964940",
   "schema_version": 1,
   "upstream": {
-    "commit": "661ebff55677c4bb771bd7fa71ebd225c1e7e711",
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
     "ref": "meta",
     "repository": "https://github.com/MetaCubeX/meta-rules-dat"
   }
