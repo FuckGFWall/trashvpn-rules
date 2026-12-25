@@ -151,15 +151,15 @@
     },
     "ru/local-domain.mrs": {
       "behavior": "domain",
-      "bytes": 9512,
-      "entries": 1178,
+      "bytes": 9507,
+      "entries": 1179,
       "format": "mrs",
-      "sha256": "2bd58141db95b369edae40180767db0371f1b774d2e45f4637e2033ccf878e68",
+      "sha256": "dee594ea44c930bc1694b28313b13eabf8c50bee00572ffd44144c044f05dc5b",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geosite/category-ru.list",
-          "sha256": "87cbcf4a2b137af1d37a26005f8550d4de573edc95569f01c089d62f3315bd45"
+          "sha256": "b7315ca2d38ea255ae19638e0e184b986a0bec06048f8f5910c48678cb72882a"
         }
       ]
     },
@@ -178,10 +178,10 @@
       ]
     }
   },
-  "revision": "9a74424ead034e176d5f40538c94d7ab816ebba37511577bfa61cfba04964940",
+  "revision": "6523f66aba1cb44da6d5d837f4ae54a5045e2ccdf50f3a19489a5baa8e4b63a1",
   "schema_version": 1,
   "upstream": {
-    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
     "ref": "meta",
     "repository": "https://github.com/MetaCubeX/meta-rules-dat"
   }
