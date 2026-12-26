@@ -43,15 +43,15 @@
   "providers": {
     "cn/local-domain.mrs": {
       "behavior": "domain",
-      "bytes": 56759,
-      "entries": 8628,
+      "bytes": 56728,
+      "entries": 8630,
       "format": "mrs",
-      "sha256": "3af613994f3b40961c387c7b9947cf6506adf66faacab31859bb7bcd4d79de85",
+      "sha256": "6735555cc7a245a61cd7a0754056a325f22c62fd63e65f2223a58d5ed8d5c121",
       "sources": [
         {
           "origin": "upstream",
           "path": "geo/geosite/geolocation-cn.list",
-          "sha256": "c6014801e98dd685a64bc2381b9bc733b6ea274f4de35f6bc6dea9300a775861"
+          "sha256": "fd175147c0939340e5afb6799602b8a94aca8bd61204d8fd658ec334202038cf"
         },
         {
           "origin": "upstream",
@@ -178,10 +178,10 @@
       ]
     }
   },
-  "revision": "6523f66aba1cb44da6d5d837f4ae54a5045e2ccdf50f3a19489a5baa8e4b63a1",
+  "revision": "5a8e7310e765bd6d2998c2352d0aa14333129a4286ab24e9ea7291d16c9ba8b8",
   "schema_version": 1,
   "upstream": {
-    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
     "ref": "meta",
     "repository": "https://github.com/MetaCubeX/meta-rules-dat"
   }
